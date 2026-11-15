@@ -10,6 +10,8 @@ type Token struct {
 const (
 	ILLEGAL = "ILLEGAL"
 	EOF     = "EOF"
+	EQ      = "=="
+	NOT_EQ  = "!="
 
 	// Identifier + Literals
 	IDENT = "IDENT" // add, foobar, x, y, ...
